@@ -1,6 +1,7 @@
 RATES = {
   "EUR": 0.92,
   "GBP": 0.79,
+  "CAD": 1.36
 }
 
 def convert_usd(amount: float, target: str) -> float:
