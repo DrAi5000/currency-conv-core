@@ -5,3 +5,4 @@ Lightweight Python utility for converting USD amounts into supported target curr
 ## Supported Currencies
 - `EUR`  (Euro)
 - `GBP`  (British) Pound
+- `CAD` (Canadian Dollar)
